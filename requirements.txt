@@ -1,0 +1,6 @@
+streamlit>=1.28.0
+pyswisseph>=2.08.00
+pytz>=2023.3
+pandas>=2.0.0
+numpy>=1.24.0
+svgwrite>=1.4.3
